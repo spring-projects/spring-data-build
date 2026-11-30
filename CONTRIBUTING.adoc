@@ -95,10 +95,9 @@ When reviewing pull requests, however, please refrain from approving or rejectin
 [[reference-documentation]]
 === Reference Documentation
 
-The reference documentation lives within the code located at the `src/docs/asciidoc` directory, in https://asciidoctor.org/[Asciidoctor format].
-For trivial changes, you may be able to browse, edit source files, and submit directly from GitHub.
+The reference documentation lives within the code located at the `src/main/antora` directory, in https://asciidoctor.org/[Asciidoctor format] via https://antora.org/[Antora].
 
-When making changes locally, run `mvn package -Pdistribute` and then browse the result under `target/site/reference/html/index.html`.
+When making changes locally, run `mvn package -Pantora` and then browse the result under `target/site/reference/html/index.html`.
 
 Asciidoctor also supports live editing.
 For more details read https://asciidoctor.org/docs/editing-asciidoc-with-live-preview/[Editing AsciiDoc with Live Preview].
