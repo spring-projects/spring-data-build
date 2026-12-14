@@ -468,10 +468,12 @@
 					<plugin>
 						<groupId>org.jetbrains.kotlin</groupId>
 						<artifactId>kotlin-maven-plugin</artifactId>
-						<inherited>false</inherited>
-						<configuration>
-							<skip>true</skip>
-						</configuration>
+						<executions>
+							<execution>
+								<id>compile</id>
+								<phase>none</phase>
+							</execution>
+						</executions>
 					</plugin>
 
 					<plugin>
@@ -562,10 +564,12 @@
 					<plugin>
 						<groupId>org.jetbrains.kotlin</groupId>
 						<artifactId>kotlin-maven-plugin</artifactId>
-						<inherited>false</inherited>
-						<configuration>
-							<skip>true</skip>
-						</configuration>
+						<executions>
+							<execution>
+								<id>compile</id>
+								<phase>none</phase>
+							</execution>
+						</executions>
 					</plugin>
 
 					<plugin>
@@ -818,10 +822,12 @@
 					<plugin>
 						<groupId>org.jetbrains.kotlin</groupId>
 						<artifactId>kotlin-maven-plugin</artifactId>
-						<inherited>false</inherited>
-						<configuration>
-							<skip>true</skip>
-						</configuration>
+						<executions>
+							<execution>
+								<id>compile</id>
+								<phase>none</phase>
+							</execution>
+						</executions>
 					</plugin>
 
 					<plugin>
